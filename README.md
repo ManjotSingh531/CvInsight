@@ -10,7 +10,7 @@ There are several ways of editing your application.
 
 **Use Lovable**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/daf6c17f-8faf-48da-9153-ba5d655814e4) and start prompting.
+Simply visit the (https://cv-insight-seven.vercel.app/) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
