@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/daf6c17f-8faf-48da-9153-ba5d655814e4
+**URL**: https://cv-insight-seven.vercel.app/
 
 ## How can I edit this code?
 
